@@ -273,9 +273,7 @@ Issues and pull requests are welcome.
 3. Run `flutter analyze` and `flutter test` before opening a pull request.
 4. Describe what changed and how you tested it.
 
-Note: the SMS parser exists twice (Dart: `sms_parser_engine.dart`, Kotlin:
-`NativeSmsParser.kt`). Parser changes must be made in **both** places,
-with a test case in `test/sms_parser_engine_test.dart`.
+
 
 ## 11. License and Contact
 
