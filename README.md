@@ -264,21 +264,7 @@ spendTrack/
 └── README.md
 ```
 
-## 10. Roadmap
-
-Planned and in-progress work (order may change):
-
-- [ ] Google Play Store release, including the SMS-permission declaration
-      for SMS-based money management
-- [ ] More bank and UPI SMS templates, driven by anonymized samples from users
-- [ ] Password-encrypted backup files
-- [ ] Recurring transactions and subscription tracking
-- [ ] Richer insights: category trends and month-over-month comparisons
-- [ ] Home-screen widget with monthly spend at a glance
-
-Have an idea? Open an issue — see [Contributing](#11-contributing).
-
-## 11. Contributing
+## 10. Contributing
 
 Issues and pull requests are welcome.
 
@@ -287,15 +273,11 @@ Issues and pull requests are welcome.
 3. Run `flutter analyze` and `flutter test` before opening a pull request.
 4. Describe what changed and how you tested it.
 
-**New bank SMS templates** are especially welcome. Two things to know:
+Note: the SMS parser exists twice (Dart: `sms_parser_engine.dart`, Kotlin:
+`NativeSmsParser.kt`). Parser changes must be made in **both** places,
+with a test case in `test/sms_parser_engine_test.dart`.
 
-- ⚠️ Always **redact/anonymize** sample SMS text before sharing it — remove
-  account numbers, phone numbers, UPI IDs, and reference numbers.
-- The parser exists twice (Dart: `sms_parser_engine.dart`, Kotlin:
-  `NativeSmsParser.kt`). Template changes must be made in **both** places,
-  with a test case in `test/sms_parser_engine_test.dart`.
-
-## 12. License and Contact
+## 11. License and Contact
 
 SpendTrack is licensed under the [MIT License](LICENSE).
 
